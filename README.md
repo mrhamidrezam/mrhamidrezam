@@ -8,6 +8,7 @@
 
 <br/><br/>
 
+<a href="https://mrhamidrezam.github.io/"><img src="https://img.shields.io/badge/Tools%20Hub-mrhamidrezam.github.io-18181B?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1117" alt="Tools Hub" /></a>
 <a href="https://hamidrezamoghaddam.ir"><img src="https://img.shields.io/badge/Website-hamidrezamoghaddam.ir-10B981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Website" /></a>
 <a href="mailto:h4midrezam@gmail.com"><img src="https://img.shields.io/badge/Email-h4midrezam%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 <a href="https://github.com/mrhamidrezam?tab=followers"><img src="https://img.shields.io/github/followers/mrhamidrezam?style=for-the-badge&logo=github&color=10B981&labelColor=0d1117" alt="Followers" /></a>
@@ -21,6 +22,19 @@
 - 🤖 Architecting **AI streaming engines**, **fault-tolerant backend primitives**, and **client-side developer studios**
 - 📦 Shipping open-source packages daily across **Python (PyPI)**, **PHP 8.4+**, and **Modern Web**
 - 🌐 Portfolio & articles at **[hamidrezamoghaddam.ir](https://hamidrezamoghaddam.ir)** · Contact: **[h4midrezam@gmail.com](mailto:h4midrezam@gmail.com)**
+
+## 🧰 Featured Open-Source Tools
+
+| Project | Stack | What it does | Links |
+| --- | --- | --- | --- |
+| **avanevis (آوانویس)** | Web / WASM | Private, in-browser Persian speech-to-text powered by TinyASR & Silero VAD | [Live App](https://mrhamidrezam.github.io/avanevis/) · [Repo](https://github.com/mrhamidrezam/avanevis) |
+| **chatdock** | Web / BYOK | Local-first AI studio (Chat, Image, Video, TTS/STT) for AvalAI, GapGPT, OpenAI, Gemini, Claude, Ollama & custom Base URL | [Live App](https://mrhamidrezam.github.io/chatdock/) · [Repo](https://github.com/mrhamidrezam/chatdock) |
+| **pinggrid** | Python 3.12+ | Multi-source ping, Check-Host (Iran nodes), Globalping, DoH DNS, `.ir` WHOIS & TLS/SSL CLI | [Docs](https://mrhamidrezam.github.io/pinggrid/) · [PyPI](https://pypi.org/project/pinggrid/) · [Repo](https://github.com/mrhamidrezam/pinggrid) |
+| **srcvault** | Python 3.12+ | Gitignore-aware code analyzer (LOC metrics), clean archiving, hot SQLite/PG/MySQL backups & SHA-256 verifier | [Docs](https://mrhamidrezam.github.io/srcvault/) · [PyPI](https://pypi.org/project/srcvault/) · [Repo](https://github.com/mrhamidrezam/srcvault) |
+| **roozgrid** | Web / JS | Client-side Jalali (Shamsi) calendar, Iranian holidays, business days & timestamp studio | [Live App](https://mrhamidrezam.github.io/roozgrid/) · [Repo](https://github.com/mrhamidrezam/roozgrid) |
+| **parsfin** | PHP 8.4+ | Iranian fintech & identity toolkit: Sheba/IBAN, Shetab BIN/Luhn, National ID & Rial/Toman words | [Repo](https://github.com/mrhamidrezam/parsfin) |
+
+→ **Browse the full searchable directory & live demos at [mrhamidrezam.github.io](https://mrhamidrezam.github.io/)**
 
 ## 🛠️ Tech Stack
 
